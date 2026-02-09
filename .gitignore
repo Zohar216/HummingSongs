@@ -1,0 +1,7 @@
+node_modules
+.next
+.env*.local
+.DS_Store
+*.pem
+next-env.d.ts
+vercel.json
